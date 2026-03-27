@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-primary: 'Poppins', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-primary);
+  background: radial-gradient(circle at top, #2e7d32 0%, #172f21 40%, #0a1820 100%);
+  color: #f1f5f9;
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 72px;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.animate-typing {
+  border-right: 2px solid #c6f6d5;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: typing 4s steps(20) infinite, blink 0.7s step-end infinite;
+}
+
+@keyframes typing {
+  0% { width: 0; }
+  50% { width: 14ch; }
+  100% { width: 14ch; }
+}
+
+@keyframes blink {
+  0%, 100% { border-color: transparent; }
+  50% { border-color: #c6f6d5; }
+}
